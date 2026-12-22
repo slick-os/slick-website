@@ -1,0 +1,112 @@
+/* SlickOS Dark Glass Design Tokens & Components */
+:root {
+  --slick-canvas: #0b1120;
+  --slick-bg: rgba(15, 23, 42, 0.90);
+  --slick-glass: rgba(15, 23, 42, 0.78);
+  --slick-surface: rgba(255, 255, 255, 0.12);
+  --slick-surface-hover: rgba(255, 255, 255, 0.22);
+  --slick-surface-active: rgba(255, 255, 255, 0.24);
+  --slick-border: rgba(255, 255, 255, 0.22);
+  --slick-border-strong: rgba(255, 255, 255, 0.42);
+  --slick-highlight: rgba(255, 255, 255, 0.20);
+  --slick-fg: #ffffff;
+  --slick-muted: rgba(255, 255, 255, 0.74);
+  --slick-accent: #38bdf8;
+  --slick-accent-bg: rgba(56, 189, 248, 0.24);
+  --slick-accent-border: rgba(125, 211, 252, 0.65);
+  --slick-danger: #fca5a5;
+  --slick-danger-bg: rgba(239, 68, 68, 0.18);
+  --slick-danger-border: rgba(248, 113, 113, 0.55);
+
+  --slick-radius-card: 22px;
+  --slick-radius-tile: 16px;
+  --slick-radius-pill: 999px;
+  --slick-shadow-card: inset 0 1px 0 var(--slick-highlight), 0 20px 48px rgba(0, 0, 0, 0.50);
+  --slick-shadow-inset: inset 0 1px 0 var(--slick-highlight);
+}
+
+.slick-glass {
+  background-color: var(--slick-glass);
+  backdrop-filter: blur(20px) saturate(140%);
+  -webkit-backdrop-filter: blur(20px) saturate(140%);
+  border: 1px solid var(--slick-border);
+  border-radius: var(--slick-radius-card);
+  color: var(--slick-fg);
+  box-shadow: var(--slick-shadow-card);
+}
+
+.slick-tile {
+  background-color: var(--slick-surface);
+  border: 1px solid var(--slick-border);
+  border-radius: var(--slick-radius-tile);
+  color: var(--slick-fg);
+  box-shadow: var(--slick-shadow-inset);
+  transition: background-color 140ms ease, border-color 140ms ease;
+}
+
+.slick-tile:hover {
+  background-color: var(--slick-surface-hover);
+  border-color: var(--slick-border-strong);
+}
+
+.slick-pill {
+  background-color: var(--slick-glass);
+  backdrop-filter: blur(20px) saturate(140%);
+  -webkit-backdrop-filter: blur(20px) saturate(140%);
+  border: 1px solid var(--slick-border);
+  border-radius: var(--slick-radius-pill);
+  color: var(--slick-fg);
+  box-shadow: var(--slick-shadow-inset);
+}
+
+.slick-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background-color: var(--slick-surface);
+  border: 1px solid var(--slick-border);
+  border-radius: var(--slick-radius-pill);
+  padding: 10px 18px;
+  color: var(--slick-fg);
+  font-size: 14px;
+  font-weight: 600;
+  box-shadow: var(--slick-shadow-inset);
+  cursor: pointer;
+  transition: background-color 140ms ease, border-color 140ms ease, transform 140ms ease;
+}
+
+.slick-btn:hover {
+  background-color: var(--slick-surface-hover);
+  border-color: var(--slick-border-strong);
+}
+
+.slick-btn-accent {
+  background-color: var(--slick-accent-bg);
+  border-color: var(--slick-accent-border);
+}
+
+.slick-btn-accent:hover {
+  background-color: rgba(56, 189, 248, 0.34);
+  border-color: rgba(125, 211, 252, 0.85);
+}
+
+.slick-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  background-color: var(--slick-surface);
+  border: 1px solid var(--slick-border);
+  border-radius: var(--slick-radius-pill);
+  color: var(--slick-fg);
+  box-shadow: var(--slick-shadow-inset);
+  cursor: pointer;
+  transition: background-color 140ms ease, border-color 140ms ease;
+}
+
+.slick-icon-btn:hover {
+  background-color: var(--slick-surface-hover);
+  border-color: var(--slick-border-strong);
+}
